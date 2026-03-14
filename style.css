@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HABIB_TURBO STORE</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="title">
+    <h1>HABIB_TURBO GAMING STORE</h1>
+    <p>Premium Gaming Services</p>
+</div>
+
+<section class="products">
+
+    <!-- CS2 -->
+    <div class="card">
+        <img src="images/cs2.jpg" alt="CS2 Gaming Service">
+        <div class="card-body">
+            <h3>CS2 Gaming Service</h3>
+            <div class="price">$8</div>
+            <button class="buy" onclick="buy()">Buy Now</button>
+        </div>
+    </div>
+
+    <!-- Free Fire -->
+    <div class="card">
+        <img src="images/freefire.jpg" alt="Free Fire Gaming Service">
+        <div class="card-body">
+            <h3>Free Fire Gaming Service</h3>
+            <div class="price">$6</div>
+            <button class="buy" onclick="buy()">Buy Now</button>
+        </div>
+    </div>
+
+    <!-- Gaming Boost -->
+    <div class="card">
+        <img src="images/boost.jpg" alt="Gaming Boost">
+        <div class="card-body">
+            <h3>Gaming Boost</h3>
+            <div class="price">$12</div>
+            <button class="buy" onclick="buy()">Buy Now</button>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    <p>Contact me on Instagram</p>
+    <a href="https://www.instagram.com/habib_turbo/" target="_blank">
+        @habib_turbo
+    </a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
